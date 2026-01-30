@@ -21,7 +21,7 @@
   <!-- ===== HEADER / NAV ===== -->
   <header class="navbar">
     <div class="container nav-wrapper">
-      <div class="brand">🥟 <strong>Siomay Rumahan</strong></div>
+      <div class="brand"><i class="fa-solid fa-utensils" aria-hidden="true"></i> <strong>Siomay Rumahan</strong></div>
       <nav class="nav-menu">
         <a href="#menu">Menu</a>
         <a href="#cara-pesan">Cara Pesan</a>
@@ -39,7 +39,7 @@
         <h1>Siomay Hangat,<br />Langsung ke Rumahmu</h1>
         <p>
           Dibuat fresh setiap pagi tanpa pengawet. <br />
-          PO malam ini, diantar hangat besok ya kak 💚
+          PO malam ini, diantar hangat besok ya kak <i class="fa-solid fa-heart" aria-hidden="true" style="color:var(--color-green);"></i>
         </p>
         <div class="hero-cta">
           <a href="#kontak" class="btn btn-primary btn-wa">Yuk PO Sekarang</a>
@@ -47,7 +47,22 @@
         </div>
       </div>
       <div class="hero-image">
-        <img src="assets/images/hero-siomay.jpg" alt="Siomay hangat" />
+        <div class="carousel" data-interval="4500" aria-label="Hero image carousel">
+          <div class="carousel-track">
+            <div class="carousel-slide current">
+              <img src="https://i.pinimg.com/736x/0c/97/aa/0c97aaf559e869125a4e8925336f069e.jpg" alt="Siomay hangat" loading="eager" />
+            </div>
+            <div class="carousel-slide">
+              <img src="https://i.pinimg.com/1200x/db/e1/65/dbe165027af0704c11cb52e91b7b367b.jpg" alt="Porsi siomay siap saji" loading="eager" />
+            </div>
+            <div class="carousel-slide">
+              <img src="https://i.pinimg.com/1200x/d3/01/73/d30173ff690f5af99f5dbb628c74511a.jpg" alt="Siomay dan lauk pendamping" loading="eager" />
+            </div>
+          </div>
+          <button class="carousel-prev" aria-label="Sebelumnya">&lt;</button>
+          <button class="carousel-next" aria-label="Berikutnya">&gt;</button>
+          <div class="carousel-indicators" role="tablist" aria-label="Indicasi slide"></div>
+        </div>
       </div>
     </div>
   </section>
@@ -58,16 +73,34 @@
       <span class="section-badge">Tentang Kami</span>
       <h2>Siomay Rumahan, Rasa Istimewa</h2>
       <p class="section-desc">
-        Hai kak 👋 Kami bikin siomay dari dapur rumah sendiri dengan bahan segar
+        Hai kak <i class="fa-solid fa-hand-wave" aria-hidden="true"></i> Kami bikin siomay dari dapur rumah sendiri dengan bahan segar
         dan proses yang higienis. Setiap porsi dibuat pagi hari supaya kakak
-        bisa menikmati siomay hangat tanpa perlu keluar rumah 🤍
+        bisa menikmati siomay hangat tanpa perlu keluar rumah <i class="fa-regular fa-heart" aria-hidden="true"></i>
       </p>
 
       <div class="feature-grid">
-        <div class="feature-card"> Dibuat dengan Cinta</div>
-        <div class="feature-card">🥜 Tanpa Pengawet</div>
-        <div class="feature-card"> Fresh Made</div>
-        <div class="feature-card">🧼 Higienis</div>
+        <div class="feature-card"> <i class="fa-solid fa-heart" aria-hidden="true"></i> Dibuat dengan Cinta</div>
+        <div class="feature-card"> <i class="fa-solid fa-seedling" aria-hidden="true"></i> Tanpa Pengawet</div>
+        <div class="feature-card"> <i class="fa-solid fa-clock" aria-hidden="true"></i> Fresh Made</div>
+        <div class="feature-card"> <i class="fa-solid fa-hand-sparkles" aria-hidden="true"></i> Higienis</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY SECTION ===== -->
+  <section id="gallery" class="section light">
+    <div class="container text-center">
+      <span class="section-badge">Galeri</span>
+      <h2>Foto-Foto Siomay dan Porsi Kami</h2>
+      <p class="section-desc">Variasi tampilan untuk inspirasi — klik gambar untuk melihat versi lebih besar.</p>
+
+      <div class="gallery-grid">
+        <div class="gallery-card"><img src="https://i.pinimg.com/736x/cd/ff/f3/cdfff35aab0446ed576f1c4b9ed2d718.jpg" alt="Siomay porsi" loading="lazy" /></div>
+        <div class="gallery-card"><img src="https://i.pinimg.com/736x/3f/d4/7d/3fd47def20a424da5171592f48c88dd3.jpg" alt="Siomay jalanan" loading="lazy" /></div>
+        <div class="gallery-card"><img src="https://i.pinimg.com/1200x/2e/5d/e4/2e5de45374e81602f47262c5f7a96c75.jpg" alt="Siomay seafood" loading="lazy" /></div>
+        <div class="gallery-card"><img src="https://i.pinimg.com/736x/65/73/93/657393d25833e7fe3d2095b02346fbfe.jpg" alt="Saus kacang siomay" loading="lazy" /></div>
+        <div class="gallery-card"><img src="https://i.pinimg.com/1200x/c7/a4/79/c7a4794a947ba5e00d01584d6fa9b4c3.jpg" alt="Siomay homemade" loading="lazy" /></div>
+        <div class="gallery-card"><img src="https://i.pinimg.com/1200x/63/cd/55/63cd55b247e76b120ef712ac160db647.jpg" alt="Siomay untuk keluarga" loading="lazy" /></div>
       </div>
     </div>
   </section>
@@ -114,15 +147,15 @@
       <h2>Gampang Banget, Kak!</h2>
 
       <div class="step-grid">
-        <div class="step-card">1⃣ Chat WhatsApp</div>
-        <div class="step-card">2⃣ PO H-1 (malam)</div>
-        <div class="step-card">3⃣ Diantar 10.00–12.00</div>
+        <div class="step-card"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat WhatsApp</div>
+        <div class="step-card"><i class="fa-solid fa-moon" aria-hidden="true"></i> PO H-1 (malam)</div>
+        <div class="step-card"><i class="fa-solid fa-truck" aria-hidden="true"></i> Diantar 10.00–12.00</div>
       </div>
 
       <div class="info-box">
-        <p>📍 Area antar: 1 kecamatan</p>
-        <p>🕘 Antar sore/malam by request</p>
-        <p>📦 Minimal order berlaku</p>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Area antar: 1 kecamatan</p>
+        <p><i class="fa-solid fa-clock" aria-hidden="true"></i> Antar sore/malam by request</p>
+        <p><i class="fa-solid fa-box" aria-hidden="true"></i> Minimal order berlaku</p>
       </div>
     </div>
   </section>
@@ -132,13 +165,13 @@
     <div class="container">
       <div class="section-header">
         <span class="section-badge">Testimoni</span>
-        <h2>Kata Mereka yang Udah Nyobain 💬</h2>
+        <h2>Kata Mereka yang Udah Nyobain <i class="fa-solid fa-comments" aria-hidden="true"></i></h2>
       </div>
 
       <div class="testimonial-grid">
         <div class="testimonial-card">
           <p>“Siomaynya enak banget kak, sausnya kerasa kacangnya dan nggak pelit.
-            Anak-anak di rumah suka semua. Pasti repeat order 🤍”</p>
+            Anak-anak di rumah suka semua. Pasti repeat order <i class="fa-regular fa-heart" aria-hidden="true"></i>”</p>
           <strong>- Rina, Ibu Rumah Tangga</strong>
         </div>
         <div class="testimonial-card">
@@ -153,7 +186,7 @@
   <!-- ===== PROMO ===== -->
   <section class="promo">
     <div class="container promo-box">
-      <h2>Diskon 10% untuk Order Pertama! 🎉</h2>
+      <h2>Diskon 10% untuk Order Pertama! <i class="fa-solid fa-gift" aria-hidden="true"></i></h2>
       <p>Pakai kode <strong>PERTAMAKALI</strong> ya kak~</p>
       <a href="#kontak" class="btn btn-dark">Klaim Promo</a>
     </div>
@@ -163,7 +196,7 @@
   <section id="kontak" class="section cta-final">
     <div class="container text-center">
       <h2>Yuk PO Sekarang, Diantar Besok!</h2>
-      <p>Slot pengantaran terbatas setiap hari 💬</p>
+      <p>Slot pengantaran terbatas setiap hari <i class="fa-solid fa-clock" aria-hidden="true"></i></p>
       <a href="#" class="btn btn-primary btn-wa-large">Chat WhatsApp Sekarang</a>
     </div>
   </section>
@@ -176,10 +209,11 @@
   </footer>
 
   <!-- Floating WhatsApp -->
-  <a href="#" class="floating-wa">💬</a>
+  <a href="#" class="floating-wa" aria-label="Chat WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
 
   <!-- JS -->
   <script src="js/animation.js"></script>
+  <script src="js/hero-carousel.js"></script>
   <script src="js/whatsapp.js"></script>
 </body>
 

@@ -7,7 +7,7 @@ const WA_NUMBER = '6281234567890';
 
 function buildMessage(custom = '') {
   return encodeURIComponent(
-    `Halo kak 👋
+    `Halo kak
 ` +
     `Saya mau PO siomay untuk besok ya.
 

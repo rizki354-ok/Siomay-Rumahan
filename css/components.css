@@ -150,3 +150,129 @@ File: css/components.css
 .floating-wa:hover {
   transform: scale(1.1);
 }
+
+/* Carousel */
+.carousel {
+  position: relative;
+  height: var(--carousel-height);
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+.carousel-track {
+  position: relative;
+  height: 100%;
+}
+.carousel-slide {
+  position: absolute;
+  inset: 0;
+  transition: opacity 0.45s var(--transition-normal);
+  opacity: 0;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  pointer-events: none;
+}
+.carousel-slide.current {
+  opacity:1;
+  z-index: 2;
+  pointer-events: auto;
+}
+.carousel-slide img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+/* Controls */
+.carousel-prev, .carousel-next {
+  position:absolute;
+  top:50%;
+  transform:translateY(-50%);
+  background:rgba(255,255,255,0.95);
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  box-shadow:var(--shadow-sm);
+  z-index: 4;
+  pointer-events: auto;
+  transition: opacity 0.2s var(--transition-fast), transform 0.18s var(--transition-fast);
+  opacity: 0.98;
+}
+.carousel-prev { left:12px; }
+.carousel-next { right:12px; }
+
+/* Indicators */
+.carousel-indicators {
+  position:absolute;
+  left:50%;
+  transform:translateX(-50%);
+  bottom:12px;
+  display:flex;
+  gap:8px;
+  z-index: 4;
+  pointer-events: auto;
+}
+.carousel-indicators .indicator {
+  width:10px;
+  height:10px;
+  background:rgba(255,255,255,0.7);
+  border-radius:999px;
+  border:none;
+  cursor:pointer;
+}
+.carousel-indicators .indicator.active { background:var(--color-green); }
+
+/* Gallery grid */
+.gallery-grid {
+  margin-top: var(--space-lg);
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--gallery-gap);
+}
+.gallery-card {
+  overflow:hidden;
+  border-radius:var(--radius-md);
+  box-shadow:var(--shadow-sm);
+  background:var(--bg-card);
+}
+.gallery-card img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  transition: transform 0.25s var(--transition-fast);
+}
+.gallery-card:hover img { transform: scale(1.04); }
+
+/* Lightbox */
+.lightbox {
+  position:fixed;
+  inset:0;
+  background: rgba(0,0,0,0.8);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:300;
+}
+.lightbox-inner {
+  max-width: 90%;
+  max-height: 90%;
+}
+.lightbox-inner img {
+  width:100%;
+  height:auto;
+  border-radius:8px;
+}
+.lightbox-close {
+  position:absolute;
+  top:20px;
+  right:20px;
+  background:transparent;
+  color:white;
+  border:0;
+  font-size:1.4rem;
+  cursor:pointer;
+}

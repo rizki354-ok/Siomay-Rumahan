@@ -44,4 +44,8 @@ File: css/variables.css
   /* Transition */
   --transition-fast: 0.2s ease;
   --transition-normal: 0.35s ease;
-}
+
+  /* Layout helpers */
+  --carousel-height: 340px;
+  --gallery-gap: 12px;
+} 
