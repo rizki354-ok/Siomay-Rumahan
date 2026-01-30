@@ -1,0 +1,39 @@
+/* ===============================
+STEP 5: ANIMATIONS (Smooth & Subtle)
+File: css/animations.css
+=============================== */
+/* Initial hidden state */
+.fade-in,
+.slide-up {
+  opacity: 0;
+  transform: translateY(24px);
+}
+
+/* Active state */
+.fade-in.active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.slide-up.active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/* Stagger utility */
+.stagger > * {
+  transition-delay: calc(var(--i, 0) * 120ms);
+}
+
+/* Micro interaction: WA pulse */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
+.floating-wa {
+  animation: pulse 6s ease-in-out infinite;
+}

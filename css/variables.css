@@ -1,0 +1,47 @@
+/* ===============================
+STEP 1: DESIGN SYSTEM (variables.css)
+File: css/variables.css
+=============================== */
+:root {
+  /* Brand Colors */
+  --color-cream: #FFF8F1;
+  --color-brown: #8B5E3C;
+  --color-green: #4CAF50;
+  --color-orange: #FFB703;
+  --color-dark: #3A2A20;
+
+  /* Text Colors */
+  --text-primary: #3A2A20;
+  --text-secondary: #6B5B52;
+  --text-muted: #9C8F88;
+
+  /* Background */
+  --bg-main: var(--color-cream);
+  --bg-card: #FFFFFF;
+  --bg-light: #FFFDFB;
+
+  /* Typography */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Radius (Material Style) */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+
+  /* Shadow (Material Elevation) */
+  --shadow-sm: 0 2px 6px rgba(0,0,0,0.08);
+  --shadow-md: 0 6px 16px rgba(0,0,0,0.10);
+  --shadow-lg: 0 12px 32px rgba(0,0,0,0.12);
+
+  /* Transition */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.35s ease;
+}

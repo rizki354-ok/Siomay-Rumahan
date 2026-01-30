@@ -1,0 +1,152 @@
+/* ===============================
+STEP 4: COMPONENTS (Material Style)
+File: css/components.css
+=============================== */
+/* Badge */
+.badge {
+  display: inline-block;
+  background: rgba(76, 175, 80, 0.12);
+  color: var(--color-green);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.badge.small {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+}
+
+/* Feature Card */
+.feature-card {
+  background: var(--bg-card);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  font-weight: 500;
+  transition: var(--transition-normal);
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Menu Card */
+.menu-card {
+  position: relative;
+  background: var(--bg-card);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-normal);
+}
+
+.menu-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+
+.menu-card h3 {
+  margin-bottom: var(--space-xs);
+}
+
+.menu-card p {
+  margin-bottom: var(--space-md);
+}
+
+.menu-card .price {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-brown);
+  margin-bottom: var(--space-md);
+}
+
+.menu-card.highlight {
+  border: 2px solid var(--color-orange);
+}
+
+.menu-card .badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+/* Step Card */
+.step-card {
+  background: var(--bg-card);
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  font-weight: 500;
+}
+
+/* Info Box */
+.info-box {
+  margin-top: var(--space-lg);
+  padding: var(--space-md);
+  background: #fff3e0;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Testimonial Card */
+.testimonial-card {
+  background: var(--bg-card);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.testimonial-card p {
+  font-style: italic;
+  margin-bottom: var(--space-md);
+}
+
+/* Promo */
+.promo-box {
+  background: white;
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+/* CTA Buttons */
+.btn-dark {
+  background: var(--color-dark);
+  color: white;
+}
+
+.btn-dark:hover {
+  opacity: 0.9;
+}
+
+.btn-wa-large {
+  padding: 16px 28px;
+  font-size: 1.05rem;
+}
+
+/* Floating WhatsApp */
+.floating-wa {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #07850b;
+  color: white;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  box-shadow: var(--shadow-lg);
+  transition: var(--transition-normal);
+  z-index: 200;
+}
+
+.floating-wa:hover {
+  transform: scale(1.1);
+}

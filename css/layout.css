@@ -1,0 +1,129 @@
+/* ===============================
+STEP 3: LAYOUT & GRID SYSTEM
+File: css/layout.css
+=============================== */
+/* Container */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 var(--space-md);
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: rgba(255, 248, 241, 0.9);
+  backdrop-filter: blur(8px);
+  z-index: 100;
+  box-shadow: var(--shadow-sm);
+}
+
+.nav-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm) 0;
+}
+
+.nav-menu a {
+  margin-left: var(--space-md);
+  font-weight: 500;
+}
+
+/* Section */
+.section {
+  padding: var(--space-xl) 0;
+}
+
+.section.light {
+  background: var(--bg-light);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Hero */
+.hero {
+  padding: calc(var(--space-xl) + 20px) 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.hero-text p {
+  margin: var(--space-md) 0 var(--space-lg);
+}
+
+.hero-image img {
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Feature */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+/* Menu */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+/* Steps */
+.step-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+  margin: var(--space-lg) 0;
+}
+
+/* Testimoni */
+.testimonial-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-lg);
+}
+
+/* Promo */
+.promo {
+  background: linear-gradient(135deg, var(--color-orange), #ffd166);
+  padding: var(--space-xl) 0;
+}
+
+.promo-box {
+  text-align: center;
+}
+
+/* CTA Final */
+.cta-final {
+  background: var(--color-green);
+  color: white;
+}
+
+.cta-final p {
+  color: rgba(255,255,255,0.9);
+}
+
+/* Footer */
+.footer {
+  background: var(--color-dark);
+  color: #eee;
+  padding: var(--space-md) 0;
+}
